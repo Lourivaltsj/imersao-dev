@@ -1,0 +1,49 @@
+[
+{
+    "nome": "javaScript",
+    "descrição": "O JS é uma linguagem web.",
+    "Link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" 
+},
+{
+    "nome": "Python",
+    "descrição": "O Py é uma linguagem de programação.",
+    "Link": "https://www.python.org/" 
+
+},
+{
+    "nome": "Java",
+    "descrição": "Java é uma linguagem de programação orientada a objetos, popular para aplicações empresariais e Android.",
+    "Link": "https://www.java.com/pt-BR/"
+},
+{
+    "nome": "C#",
+    "descrição": "C# (C Sharp) é uma linguagem moderna, orientada a objetos e desenvolvida pela Microsoft para a plataforma .NET.",
+    "Link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+},
+{
+    "nome": "C++",
+    "descrição": "C++ é uma extensão da linguagem C, conhecida por seu alto desempenho, usada em jogos, sistemas operacionais e software de baixa latência.",
+    "Link": "https://isocpp.org/"
+},
+{
+    "nome": "PHP",
+    "descrição": "PHP é uma linguagem de script do lado do servidor amplamente utilizada para o desenvolvimento web.",
+    "Link": "https://www.php.net/"
+},
+{
+    "nome": "TypeScript",
+    "descrição": "TypeScript é um superset do JavaScript que adiciona tipagem estática opcional à linguagem.",
+    "Link": "https://www.typescriptlang.org/"
+},
+{
+    "nome": "Go",
+    "descrição": "Go (ou Golang) é uma linguagem de programação compilada e concorrente, criada pelo Google.",
+    "Link": "https://go.dev/"
+},
+{
+    "nome": "Rust",
+    "descrição": "Rust é uma linguagem de programação focada em segurança, velocidade e concorrência.",
+    "Link": "https://www.rust-lang.org/pt-BR"
+}
+
+]
